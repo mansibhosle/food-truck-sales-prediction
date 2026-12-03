@@ -30,3 +30,8 @@ The pipeline reports mean absolute error on a held-out synthetic dataset. Origin
 
 ## Limitations
 This is a simplified local demonstration, not a live weather API integration or original benchmark. Location clusters are not evidence of optimal locations.
+
+## Verification and dashboard
+[![CI](https://github.com/mansibhosle/food-truck-sales-prediction/actions/workflows/demo.yml/badge.svg)](https://github.com/mansibhosle/food-truck-sales-prediction/actions/workflows/demo.yml)
+
+The Streamlit app initializes synthetic outputs on first launch. For a clean local run, use `python run.py` and `python -m unittest test_demo`. Generated outputs are demonstration results, not original project evidence.
